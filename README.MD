@@ -1,4 +1,4 @@
-#Raw LDAP Client
+# Raw LDAP Client
 
 ## Overview
 A raw LDAP client (designed as part of computer networks module as part of the University of Pretoria) implemented in Java that communicates directly with an OpenLDAP server over TCP port 389. All LDAP messages are  constructed and parsed using BER (Basic Encoding Rules) encoding as in RFC 4511. all communication is handled through raw socket byte functions.
